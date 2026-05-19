@@ -1,7 +1,0 @@
-__pycache__/
-*.pyc
-venv/
-.env
-mosquitto/data/
-mosquitto/log/
-.DS_Store
